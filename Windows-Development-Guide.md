@@ -1,0 +1,1 @@
+1 Build Static Qt Lib.
