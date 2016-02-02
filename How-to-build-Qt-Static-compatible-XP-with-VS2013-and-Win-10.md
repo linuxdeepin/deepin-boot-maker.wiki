@@ -27,23 +27,7 @@ QMAKE_CFLAGS_RELEASE_WITH_DEBUGINFO += -O2 -MT -Zi
 QMAKE_CFLAGS_DEBUG      = -Zi -MTd
 ```
 
-Support Windows XP platform， change
-
-```
-DEFINES                += UNICODE WIN32
-...
-QMAKE_LFLAGS_CONSOLE    = /SUBSYSTEM:CONSOLE
-QMAKE_LFLAGS_WINDOWS    = /SUBSYSTEM:WINDOWS
-```
-
-to
-
-```
-DEFINES                += UNICODE WIN32 _USING_V110_SDK71_
-...
-QMAKE_LFLAGS_CONSOLE    = /SUBSYSTEM:CONSOLE\",5.01\"
-QMAKE_LFLAGS_WINDOWS    = /SUBSYSTEM:WINDOWS\",5.01\"
-```
+Support Windows XP platform， and **-target xp** when you run configure
 
 #### 2 buld Qt with this:
 
